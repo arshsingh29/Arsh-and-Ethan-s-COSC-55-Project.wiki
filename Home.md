@@ -53,10 +53,5 @@ Despite the challenges posed by account restrictions, this project provided a va
 2. **Advanced Firewall Configuration**: Implement a fully-featured AWS WAF for more comprehensive protection.
 3. **Automation of Security Alerts**: Expand the use of AWS Security Hub to automate responses to security threats.
 
-## Acknowledgments
-
-- AWS for providing the platform and tools to explore cloud security.
-- Tech Savvy Solutions (fictional) for serving as the project scenario.
-
 
 
