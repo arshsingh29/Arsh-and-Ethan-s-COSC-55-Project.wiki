@@ -4,6 +4,24 @@
 
 Welcome to the Tech Savvy Solutions Cloud Security Project! This project focuses on creating a secure cloud environment for a fictional company, Tech Savvy Solutions, using Amazon Web Services (AWS). The environment is designed to protect sensitive data, ensure compliance, and manage access effectively. The key focus areas include Key Management, Data Versioning, and Security Monitoring, all while adhering to best practices in cloud security.
 
+## Table of Contents
+
+### Milestone 1
+* [Module 1](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Module-1)
+* [Resources](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Resources)
+
+### Milestone 2
+* [Deployment Plan](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Deployment-Plan)
+* [Solutions Diagram](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/TechSavvy-Solutions-Diagram)
+
+### Milestone 3
+* [Project Milestone 3](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Project-Milestone-3)
+
+### Milestone 4
+* [Project Milestone 4](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Project-Milestone-4)
+* [Project Milestone 4 Summary](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Project-Milestone-4-Summary)
+* [Project Milestone 4 Testing Plan](https://github.com/arshsingh29/Arsh-and-Ethan-s-COSC-55-Project/wiki/Project-Milestone-4-Testing-Plan)
+
 ## Project Goals
 
 1. **Implement a Key Management System (KMS)**: Secure sensitive data using role-based access and encryption keys.
