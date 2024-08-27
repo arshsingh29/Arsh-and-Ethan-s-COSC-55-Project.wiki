@@ -2,7 +2,7 @@
 
 ## DISCLAIMER
 
-This testing plan is purely hypothetical. We wrote most of this plan that this environment would be fully functional but that unfortunately is not the case :( As a result, this is a barebones testing plan that we would implement if we had the permissions and assistance required to do so.
+This testing plan is purely hypothetical. We wrote most of this plan that this environment would be fully functional but that unfortunately is not the case due to how quickly we had to switch the scope of our project after realizing that most of it would not be functional :( As a result, this is a barebones testing plan that we would implement if we had the permissions and assistance required to do so.
 
 ## 1. Introduction
 
