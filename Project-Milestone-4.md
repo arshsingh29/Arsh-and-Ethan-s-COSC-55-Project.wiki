@@ -14,7 +14,7 @@ We created a Security Hub Endpoint that linked our Security Hub to our VPC. This
 
 <img width="599" alt="Screenshot 2024-08-27 at 1 00 15 PM" src="https://github.com/user-attachments/assets/5b71351d-74f1-4b3e-92c4-fb492a92801a">
 
-We wanted to be able to access our Security Hub by using the CLI and then running the script `aws securityhub get-findings` to get findings from the Security Hub. However, it required us to have an AWS Access Key, which we could only achieve through the IAM role permission for Security Group readability, which we unfortunately did not have.
+We wanted to be able to access our Security Hub by using the CLI and then running the script `aws securityhub get-findings` to get findings from the Security Hub. However, even after using the AWS Access Key to enter CLI, we needed IAM role permissions for Security Group readability, which we unfortunately did not have.
 
 <img width="576" alt="Screenshot 2024-08-27 at 1 02 59 PM" src="https://github.com/user-attachments/assets/afdfb8d2-d38e-41ed-ac5e-e5d7db4af9cd">
 
