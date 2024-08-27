@@ -4,6 +4,12 @@
 
 Tech Savvy Solutions undertook a project to design and implement a secure and functional cloud environment using AWS services. The goal was to create a resilient infrastructure that could support the company's operations while ensuring robust security measures were in place to protect sensitive data and resources. This environment consists of a public web server, a public bastion host, and a private application server, all of which are running on EC2 instances within a VPC. The project also involved the integration of additional AWS services to enhance security, data management, and disaster recovery.
 
+## Updated Solutions Diagram
+
+![IMG_F20AD25DA8F0-1](https://github.com/user-attachments/assets/5cea124b-4038-46bb-9b4c-ef4481a441a9)
+
+This solutions Diagram shows our updated functional cloud environment after the realizations that we had between Milestones 3 and 4. We realized that we would have access to roles on IAM, so we made a Firewall and implemented S3 bucket versioning to bolster security. The AWS Security Hub would notify user groups and roles with administrative access that suspicious activity was occurring and depending on whether the activity was internal or external (within application server or web server) on of either the S3 bucket versioning or Firewall would be updated. All the services are connected through the VCP. We hoped that we could use Cloud Trails to keep logs of all the activity but were unable to do so. We also hoped to automate this entire process, but were not able to do so either given how quickly we had to pivot the scope of our project. We hope to implement these in the future. 
+
 ## EC2 Instances
 
 The environment includes three key EC2 instances:
